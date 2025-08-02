@@ -5,3 +5,9 @@ type Spec struct{ //exported struct start with capital letter
 	Price int    //exported field
 	model string //unexported field start with small letter
 }
+
+type Person struct {
+	Name string `db:"name"`
+	Age  int    `db:"age"`
+	Index int    `db:"index"`
+}
