@@ -12,4 +12,9 @@ func main(){
 	arr2 := [5]int{11,22,33,44,55}
 	fmt.Println("Array2=",arr2)
 
+	country := "France"
+	lastThree:= country[len(country)-3:]
+
+	fmt.Println(lastThree)
+
 }
